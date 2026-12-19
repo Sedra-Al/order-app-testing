@@ -17,7 +17,7 @@ class OrderServiceTest {
 
     @InjectMocks
     private OrderService service;
-
+ 
     @Test
     void checkout_validOrder_returnsPaidOrder() {
         when(gateway.charge("cust-1", 40.0)).thenReturn(true);
